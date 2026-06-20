@@ -17,6 +17,7 @@ const SCAN_MAP = [
     { routePrefix: '/python/base/', dir: 'python/base', title: 'Python 基础' },
 
     { routePrefix: '/module/linux/', dir: 'module/linux', title: 'Linux' },
+    { routePrefix: '/module/git/', dir: 'module/git', title: 'Git' },
     { routePrefix: '/module/xc/', dir: 'module/xc', title: '关于部署的问题' },
 ]
 

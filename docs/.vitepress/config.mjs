@@ -1,6 +1,8 @@
 // docs/.vitepress/config.mjs
 import { defineConfig } from 'vitepress'
 import { sidebarObj, getNavLink } from './auto-gen.mjs'  //自动生成侧边栏
+import { text } from 'stream/consumers'
+import { link } from 'fs'
 
 export default defineConfig({
   title: "博客-文档站",
@@ -48,6 +50,7 @@ export default defineConfig({
         text: 'MODULE FIVE',
         items: [
           { text: 'Linux', link: getNavLink('/module/linux/') },  //更改路由需要到auto-gen.mjs中进行对应的修改(路由修改)
+          { text: 'Git', link: getNavLink('/module/git/') },
           { text: '关于部署的问题', link: getNavLink('/module/xc/') },
         ]
       }
