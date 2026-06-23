@@ -8,6 +8,6 @@ import { useRouter } from 'vitepress'
 
 const router = useRouter()
 onMounted(() => {
-  router.go('/module/git/非常规操作')
+  router.go('/module/git/常规操作')
 })
 </script>
