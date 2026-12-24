@@ -1,4 +1,5 @@
 // docs/.vitepress/auto-gen.mjs
+// 只读模块：仅扫描目录生成侧边栏/导航数据，不写入任何文件（禁止在此添加创建或覆写 docs 下 Markdown 的逻辑）
 import fs from 'fs'
 import path from 'path'
 
@@ -74,30 +75,6 @@ function findFirstLink(items) {
     return null
 }
 
-/** 生成虚拟 index.md (作为 URL 手动输入的兜底) */
-function ensureIndexFile(dir, targetLink) {
-    if (!targetLink) return
-    const fullDir = path.resolve(process.cwd(), 'docs', dir)
-    if (!fs.existsSync(fullDir)) return
-
-    const indexPath = path.join(fullDir, 'index.md')
-    const content = `---
-sidebar: false
-layout: false
----
-<script setup>
-import { onMounted } from 'vue'
-import { useRouter } from 'vitepress'
-
-const router = useRouter()
-onMounted(() => {
-  router.go('${targetLink}')
-})
-</script>
-`
-    fs.writeFileSync(indexPath, content, 'utf8')
-}
-
 // === 执行初始化逻辑 ===
 
 const sidebarObj = {}
@@ -114,7 +91,6 @@ for (const item of SCAN_MAP) {
         const firstLink = findFirstLink(items)
         if (firstLink) {
             routeFirstLinkMap[item.routePrefix] = firstLink
-            ensureIndexFile(item.dir, firstLink)
         }
     }
 }
