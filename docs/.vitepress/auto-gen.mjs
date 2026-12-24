@@ -14,8 +14,7 @@ const SCAN_MAP = [
     { routePrefix: '/frontent/frame/', dir: 'frontent/frame', title: '框架' },
     { routePrefix: '/frontent/three/', dir: 'frontent/three', title: '三件套' },
 
-    { routePrefix: '/python/advance/', dir: 'python/advance', title: 'Python 进阶' },
-    { routePrefix: '/python/base/', dir: 'python/base', title: 'Python 基础' },
+    { routePrefix: '/ai/', dir: 'ai', title: '本Demo之AI操作' },
 
     { routePrefix: '/module/linux/', dir: 'module/linux', title: 'Linux' },
     { routePrefix: '/module/git/', dir: 'module/git', title: 'Git' },

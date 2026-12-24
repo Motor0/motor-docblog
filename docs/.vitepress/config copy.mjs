@@ -10,11 +10,8 @@ export default defineConfig({
       { text: 'Home', link: '/' },
       { text: 'Examples', link: '/markdown-examples' },
       {
-        text: 'Python',
-        items: [
-          { text: 'advance', link: '/python/advance/ad' },
-          { text: 'base', link: '/python/base/bs' },
-        ]
+        text: 'Don\'t-Think',
+        link: getNavLink('/ai/')
       },
       {
         text: '前端',
@@ -77,25 +74,6 @@ export default defineConfig({
           ]
         }
       ],
-
-      //Python 另起一路
-      '/python/advance/ad': [
-        {
-          text: 'Python 进阶',
-          items: [
-            { text: "进阶内容", link: "/python/advance/ad" }
-          ]
-        }
-      ],
-      '/python/base/bs': [
-        {
-          text: 'Python 基础',
-          items: [
-            { text: "基础内容", link: "/python/base/bs" }
-          ]
-        }
-      ]
-
 
     },
 
