@@ -51,11 +51,8 @@ export default defineConfig({
         ]
       },
       {
-        text: 'Python',
-        items: [
-          { text: '基础', link: getNavLink('/python/base/') },
-          { text: '进阶', link: getNavLink('/python/advance/') },
-        ]
+        text: 'Don\'t-Think',
+        link: getNavLink('/ai/')
       },
       {
         text: 'MODULE FIVE',
