@@ -518,8 +518,7 @@ git push -u origin feature/new-task
 | Actions         | 自动化工作流                    |
 | Deploy          | 部署发布                        |
 
-## 最后记住五句话
-
+# FIVE
 1. master 是正式主分支，通常不直接在上面开发。
 2. 每个独立开发任务可以创建一个新的 feature 分支。
 3. Push 是上传代码，PR 是申请审核和合并，两者不是一回事。
