@@ -555,9 +555,7 @@ git push -u origin feature/new-article
 
 **Keep Learning · Keep Building · Keep Sharing**
 
-## **最重要的地方，再帮你归纳一次**
-
-以后你只要记住这张表，就不会搞混：
+## **最重要的地方，再归纳一次**
 
 情况一
 
@@ -583,4 +581,4 @@ git push -u origin feature/new-article
 
 创建目录，并修改 auto-gen.mjs 和 config.mjs。
 
-**还有一个重要提醒：** 目前你的程序只自动扫描 `SCAN_MAP` 已登记的目录，不会自动发现新的一级分类。这是当前项目的实际设计，不要误以为新建任何文件夹，顶部导航都会自动出现。
+**还有一个重要提醒：** 目前程序只自动扫描 `SCAN_MAP` 已登记的目录，不会自动发现新的一级分类。这是当前项目的实际设计，不要误以为新建任何文件夹，顶部导航都会自动出现。
